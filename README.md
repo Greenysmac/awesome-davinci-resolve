@@ -50,6 +50,7 @@ If a tool isn't listed yet, it hasn't been rejected on merit; it may simply be b
 
 - [Alex Audio Butler](https://alexaudiobutler.com) - Automated mixing/mastering. Popular for web content creators. `Paid`
 - [Auburn Sounds](https://www.auburnsounds.com/index.html) - Gates, dynamics, voice modulation, and spatialization. Cross-platform; offers free versions. `Free/Paid`
+- [Chroma Audio](https://haidood.github.io/chroma-release/) - Native Win64 VST3/VST2 and Universal macOS AUv2/VST3 mixing, mastering, and synth plugins for Fairlight (also installable via the MIT Homebrew Cask tap at https://github.com/haidood/homebrew-chroma-audio), including 5 permanently free plugins (ChromaWidener, ChromaTransientShaper, ChromaMirror, ChromaShave, Chroma27), $5 Indie Mix Pack, $15 full lifetime suite, and published SHA-256 checksums. *(by Chroma Audio)* `Free/Paid`
 - [GPU Audio](https://www.gpu.audio) - Startup offering GPU-accelerated Audio plugins. `Paid`
 - [igorski.nl](https://www.igorski.nl/download) - More music-based, but does offer some effects and reverbs. `Paid`
 - [iZotope (RX suite)](https://www.izotope.com) - RX suite is an industry standard for noise reduction. Other audio effects available. *(by iZotope)* `Paid`
