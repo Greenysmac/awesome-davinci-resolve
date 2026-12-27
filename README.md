@@ -270,6 +270,7 @@ If a tool isn't listed yet, it hasn't been rejected on merit; it may simply be b
 - [snap-captions](https://github.com/cutbypham/snap-captions) - Community Snap Captions distribution and additional caption styles. *(by cutbypham)* `Free` `Open source (Unlicense)` <sub>(⭐ 28 · updated 2025-03)</sub>
 - [squawk](https://github.com/in03/squawk) - Whisper subtitle integration that renders timeline audio, transcribes it, and imports subtitles. Resolve 18; archived / no longer maintained. *(by in03)* `Free` `18` `Open source (MIT)` <sub>(⭐ 40 · updated 2024-11)</sub>
 - [srt_to_textplus](https://github.com/atmosfar/srt_to_textplus) - Generate animated Fusion TextPlus titles from SRT subtitles. Legacy Python 2.7 workflow. *(by atmosfar)* `Free` <sub>(⭐ 13 · updated 2020-09)</sub>
+- [SubtitleGo](https://subtitlego.com/srt-editor) - Local browser editor for plain SRT files that fixes unintended timing overlaps. Free without an account. Optional cloud translation may cost extra. *(by SubtitleGo)* `Free/Paid` `Web`
 - [whisper-word-captions](https://github.com/philippprimisser-max/whisper-word-captions) - Python script for offline word-by-word captions; can write an SRT for Resolve. *(by philippprimisser-max)* `Free` `macOS, Windows, Linux` `Open source (MIT)` <sub>(⭐ 0 · updated 2026-10)</sub>
 
 ## Gen Media
