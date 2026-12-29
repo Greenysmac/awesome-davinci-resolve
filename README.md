@@ -152,6 +152,7 @@ If a tool isn't listed yet, it hasn't been rejected on merit; it may simply be b
 - [Textuler](https://textuler.io/features) - Ultimate plugin for creating chat & text bubbles, advanced text, and UI elements. `Paid`
 - **TimeInPixel (Nobe tools)** - Color Assistance Tools: Nobe OmniScope, Nobe Display, False Color Nobe. `Paid`
 - [Totonoe Skin Retouch](https://totonoe.designstudiomarimo.com/en/resolve) - Skin-smoothing OFX for Mac, tested on Free 20.3.2. *(by Totonoe)* `Paid` `macOS` `20.3.2`
+- [Video Upscaler AI](https://getvideoupscaler.com/#plugins) - Local Apple Silicon OpenFX + Metal AI video upscaler with free Apple MetalFX and Apple Super Resolution (no watermark), optional Real-ESRGAN and BSRGAN CoreML restoration models, Metal CAS detail boost, preserve grain, and Before/After split compare. *(by Kovallux)* `Free/Paid` `macOS` `18-21`
 - [VideoVillage (Filmbox/Scatter)](https://videovillage.co/filmbox) - FilmBox (Film Emulation) and Scatter (Diffusion). Also makes Lattice (LUT builder). *(by VideoVillage)* `Paid` `macOS only`
 
 ## Templates, Macros, & Scripts
