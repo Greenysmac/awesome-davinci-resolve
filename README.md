@@ -162,6 +162,7 @@ If a tool isn't listed yet, it hasn't been rejected on merit; it may simply be b
 - [AEScripts (BeatEdit / ShotList Creator)](https://aescripts.com) - Offers scripts like BeatEdit for rhythm and ShotList Creator. *(by AEScripts)* `Paid`
 - **Art3studios** - Offers "some nice free preset things with titles". `Free/Paid`
 - [Chris Boustedt](https://www.chrisboustedt.com/products/chriss-boustedts-edit-like-tom-noske-asset-pack) - Clean preset packs for simple animations (e.g., The Minimal Preset Pack). *(by Chris Boustedt)* `Paid`
+- [Cine LUT Pack, 6 free LUTs](https://tanglement.ai/cine-luts/free-luts/?utm_source=awesome-davinci-resolve&utm_medium=directory&utm_campaign=visitors-1229) - Six free cinematic 33-point .cube looks, each with a before and after still. *(by Tanglement)* `Free` `macOS, Windows, Linux`
 - [DigDeScript text effects](https://www.patreon.com/digdescript) - Free Fusion text effects: [ExplodingTextV1](https://www.patreon.com/digdescript/posts/explodingtextv1-173018302) (per-character text explosion title); [Text+ Motion Animator](https://www.patreon.com/digdescript/posts/text-motion-free-173100227) (Text+ entrances and exits without keyframes). *(by DigDeScript)* `Free` `Windows, Linux` `21+`
 - **DrFusion MotionCurves PRO Script** - Script/macro tool. *(by DrFusion)* `Paid`
 - [Editors Lab](https://editorslab.store) - Creative hub for presets and plugins (e.g., AuthenticVHS, Motion Sweet). `Paid`
