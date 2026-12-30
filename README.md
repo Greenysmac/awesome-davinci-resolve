@@ -277,6 +277,7 @@ If a tool isn't listed yet, it hasn't been rejected on merit; it may simply be b
 *Generative AI media tools, including ComfyUI integrations.*
 
 - [comfyUI_DaVinciResolve](https://github.com/barckley75/comfyUI_DaVinciResolve) - ComfyUI nodes connecting generative AI workflows to Resolve. *(by barckley75)* `Free` <sub>(⭐ 50 · updated 2024-06)</sub>
+- [Phosphene](https://github.com/mrbizarro/Phosphene) - Offline Apple Silicon MLX studio for local AI video with sound, 24 MP images, speech, and music, exporting ProRes 422 HQ, FCP7 XML, and audio stems directly to DaVinci Resolve. *(by Mr. Bizarro)* `Free` `macOS` `Open source (MIT)` <sub>(⭐ 831 · updated 2026-12)</sub>
 
 ## Linux
 
